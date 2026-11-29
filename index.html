@@ -177,6 +177,9 @@ html,body{margin:0;padding:0;background:#F7F1E8;}
   box-shadow:inset 0 0 0 1px var(--mx-line);
 }
 .matrix-app .mx-tab + .mx-tab{margin-left:-1px;}
+.matrix-app a.mx-tab-km{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;line-height:1.35;border-bottom:0;}
+.matrix-app a.mx-tab-km small{font-size:8.5px;letter-spacing:.16em;color:var(--mx-gold-dp);}
+@media (min-width:721px){.matrix-app .mx-tabs{display:inline-grid;grid-template-columns:repeat(3,auto);max-width:100%;}.matrix-app .mx-tabs .mx-tab{padding-left:16px;padding-right:16px;letter-spacing:.14em;}.matrix-app .mx-tabs .mx-tab:nth-child(n+4){margin-top:-1px;}.matrix-app .mx-tabs .mx-tab:nth-child(4){margin-left:0;}}
 .matrix-app .mx-tab:hover{color:var(--mx-ink);}
 .matrix-app .mx-tab.is-on{
   color:#F6E9D6 !important;
@@ -1192,6 +1195,7 @@ html,body{margin:0;padding:0;background:#F7F1E8;}
           <button type="button" class="mx-tab mx-tab-br">Личный бренд</button>
           <button type="button" class="mx-tab mx-tab-dg">Деньги</button>
           <button type="button" class="mx-tab mx-tab-pg">Прогноз</button>
+          <a class="mx-tab mx-tab-km" href="https://axis-axi.github.io/karmicheskaya-karta/">Кармическая карта<small>нумерология</small></a>
         </div>
         <div class="mx-gen" id="mxGen" role="group" aria-label="Пол">
           <span>Я</span>
