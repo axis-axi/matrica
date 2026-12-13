@@ -3312,8 +3312,9 @@ function run(){
   var Y = pickY, R = MX.reduce;
   var yearly = R(ds(Y));
   var base = R(ds(p.year));
-  var A = R(p.day + yearly), B = R(p.mon + yearly), V = R(base + yearly);
-  var G = R(R(p.day + p.mon + base) + yearly), D = R(A + B + V + G);
+  /* матрица года как в платном прогнозе (Книга 1, раздел 2.3): день и месяц рождения, вместо года рождения год прогноза */
+  var YM = MX.extend(MX.calculateMatrix(p.day, p.mon, Y));
+  var A = YM.a, B = YM.b, V = YM.c, G = YM.d, D = YM.e;
   $('pgH').textContent = 'Ваш ' + Y + ' год по матрице судьбы';
   $('pgNote').textContent = 'Дата рождения ' + MX.pad(p.day) + '.' + MX.pad(p.mon) + '.' + p.year;
   $('pgFormula').innerHTML = '<span>Суть года <b>' + D + '</b></span><span>Ресурс <b>' + A + '</b></span><span>Талант <b>' + B + '</b></span><span>Задача <b>' + V + '</b></span><span>Экзамен <b>' + G + '</b></span>';
