@@ -797,6 +797,8 @@ html,body{margin:0;padding:0;background:#F7F1E8;}
 .matrix-app .mx-free-hook .mx-btn{white-space:nowrap;}
 .matrix-app .mx-more-cta{margin-top:18px;padding:14px 16px;background:var(--mx-bg2);box-shadow:inset 0 0 0 1px var(--mx-hair);font-size:12.5px;color:var(--mx-ink);}
 .matrix-app .mx-more-cta a{color:var(--mx-wine) !important;border-bottom:1px solid var(--mx-gold);text-decoration:none;white-space:nowrap;}
+.matrix-app .mx-more-cta a.mx-btn{color:#F6E9D6 !important;border-bottom:0;white-space:normal;}
+.matrix-app .mx-more-cta a.mx-btn.mx-btn-ghost{color:var(--mx-wine) !important;}
 .matrix-app .mx-demo-cap{text-align:center;margin-top:10px;font-family:var(--mx-sans);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mx-gold-dp);}
 
 @media (max-width:1380px){ .matrix-app .mx-rail{display:none;} }
@@ -1508,10 +1510,6 @@ html,body{margin:0;padding:0;background:#F7F1E8;}
         <div class="mx-card mx-pg-mbox" id="pgMonthBox" aria-live="polite"></div>
         <div id="pgTease"></div>
         <div class="mx-offer-cap">Следующий шаг</div>
-        <div class="mx-cl-terms mx-offer">
-          <p><b>Прогноз на год, 999 ₽</b>Полный разбор матрицы вашего года: каждый месяц с советами и тем, где можно просесть, периоды по дню рождения, деньги и отношения года, цвета, программа года. Готовый файл PDF или Word</p>
-          <a class="mx-btn" href="https://t.me/nadyakuht" target="_blank" rel="noopener">Заказать разбор</a>
-        </div>
         <div class="mx-cl-terms mx-offer">
           <p><b>Калькулятор «Прогноз на год», <s>2&nbsp;999&nbsp;₽</s> 1&nbsp;999&nbsp;₽</b>Считайте прогноз на любой год сами и для любых дат: куда направить силы, где экзамен года и что беречь. Каждый месяц с советами, готовый файл в PDF и Word. Доступ бессрочный, методичка в комплекте. Скидка до 31 декабря включительно</p>
           <span style="display:flex;flex-direction:column;gap:8px;flex:none"><a class="mx-btn" href="https://t.me/nadyakuht" target="_blank" rel="noopener">Купить калькулятор</a><a class="mx-btn mx-btn-ghost" href="/kalkulyatory/#k4">Что внутри</a></span>
@@ -3416,7 +3414,7 @@ function run(){
   $('pgTease').innerHTML = '<div class="mx-card"><div class="mx-card-cap">Что в вашем полном прогнозе</div><div class="mx-me-name">По вашей дате</div><div class="mx-card-txt">'
     + trows.map(function(r){ return '<p class="mx-deep-lock' + (r[0] === '·' ? ' is-closed' : '') + '"><i>' + r[0] + '</i><span>' + e(r[1]) + '</span></p>'; }).join('')
     + '<p>Закрытые строки раскрываются в полном прогнозе на год: это файл в PDF или Word, который остаётся у вас.</p>'
-    + '<div class="mx-more-cta"><a class="mx-btn" href="https://t.me/nadyakuht" target="_blank" rel="noopener">Заказать прогноз на год</a> <a class="mx-btn mx-btn-ghost" href="/kalkulyatory/#k4">Калькулятор прогноза</a></div></div></div>';
+    + '<div class="mx-more-cta"><a class="mx-btn" href="https://t.me/nadyakuht" target="_blank" rel="noopener">Заказать прогноз на год, 999 ₽</a></div></div></div>';
   $('pgMonthsNote').textContent = 'Энергия каждого месяца показана выше. Выберите месяц в списке, и ниже появится его короткий разбор. Остальные месяцы можно открывать по очереди. Подробный разбор каждого месяца с периодами по дню рождения, деньгами и отношениями года есть в полном прогнозе.';
   res.classList.add('is-on');
   setTimeout(function(){ window.scrollTo({top: res.getBoundingClientRect().top + window.pageYOffset - 20, behavior: 'smooth'}); }, 60);
